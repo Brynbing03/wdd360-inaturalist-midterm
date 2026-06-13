@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f3;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  main {
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  form {
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  input,
+  button {
+    padding: 10px;
+    margin-top: 8px;
+  }
+  
+  button {
+    cursor: pointer;
+    background: #3b7f4c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+  }
+  
+  .place-button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    text-align: left;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  .message {
+    text-align: center;
+    font-weight: bold;
+  }

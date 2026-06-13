@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iNaturalist Place Search</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>iNaturalist Identification Search</h1>
+
+    <form id="place-form">
+      <label for="place-search">Search for a place:</label>
+      <input id="place-search" type="text" placeholder="Example: Idaho" required />
+      <button type="submit">Search Places</button>
+    </form>
+
+    <section id="places"></section>
+
+    <section id="results"></section>
+  </main>
+</body>
+</html>
